@@ -1,0 +1,16 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+
+# AWS
+lambda_package.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+*.egg-info/
+dist/
+build/

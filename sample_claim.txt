@@ -1,0 +1,35 @@
+INSURANCE CLAIM FORM
+
+Policy Number: AUTO-2024-789456
+Claimant Name: John Smith
+Contact: john.smith@email.com
+Phone: (555) 123-4567
+
+Claim Type: Auto Insurance - Collision
+Date of Incident: January 15, 2024
+Time of Incident: 2:30 PM
+Location: Interstate 95, Exit 42, Miami, FL
+
+INCIDENT DESCRIPTION:
+While driving southbound on I-95, another vehicle (2022 Honda Accord, License: ABC-1234) 
+failed to yield at the merge point and collided with the driver's side of my vehicle 
+(2023 Toyota Camry, License: XYZ-9876). The impact caused significant damage to the 
+driver's side door and front quarter panel.
+
+Weather conditions were clear, road was dry. Police report filed (Report #: 2024-001234).
+No injuries reported at the scene. Both vehicles were drivable and moved to the shoulder.
+
+CLAIMED AMOUNT: $4,500.00
+
+SUPPORTING DOCUMENTS:
+- Police Report #2024-001234
+- Photos of vehicle damage (8 photos attached)
+- Repair estimate from ABC Auto Body Shop
+- Witness statement from passenger Jane Doe
+
+ADDITIONAL NOTES:
+The other driver admitted fault at the scene. Their insurance information was exchanged.
+Vehicle is currently at ABC Auto Body Shop awaiting approval for repairs.
+
+Claimant Signature: John Smith
+Date Submitted: January 16, 2024
